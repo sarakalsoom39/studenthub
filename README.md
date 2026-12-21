@@ -17,9 +17,9 @@ A React JS frontend project developed by **Sara Kalsoom** (`sarakalsoom39`). Bui
 
 ## How to Run Locally (VS Code)
 1. Make sure **Node.js** (version 18 or newer) is installed from [nodejs.org](https://nodejs.org).
-2. Open VS Code -> **File -> Open Folder** -> select the `studenthub` folder.
+2. Open VS Code -> **File -> **Open Folder** -> select the `studenthub` folder.
 3. Open a new terminal in VS Code (**Terminal -> New Terminal**) and run:
 
-```bash
+bash
 npm install
 npm run dev
